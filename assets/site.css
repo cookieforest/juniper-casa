@@ -210,6 +210,14 @@ section { position: relative; }
 .shelf { list-style: none; margin: 0; padding: 0; display: grid; gap: 22px; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
 .shelf__item a { display: block; color: var(--ink); text-decoration: none; font-weight: 500; }
 .shelf__item img { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; border-radius: var(--radius); background: var(--card); margin-bottom: 8px; }
+/* Breadcrumbs, hub list, related links (s295) */
+.crumbs ol { list-style: none; margin: 0 0 1rem; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 0; font: 600 .78rem/1.4 var(--body); letter-spacing: .08em; text-transform: uppercase; color: var(--sage-deep); }
+.crumbs li + li::before { content: "/"; margin: 0 .55em; color: var(--ink-soft); }
+.crumbs a { color: var(--sage-deep); }
+.crumbs [aria-current] { color: var(--ink-soft); overflow-wrap: anywhere; }
+.hubs { margin: 0; padding-left: 1.2em; line-height: 1.8; }
+.section-head small { font-size: .6em; color: var(--ink-soft); }
+.pack__more { margin: 18px 0 0; }
 @media (max-width: 520px) { .shelf, .pack__grid--all { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; } }
 
 /* About */
